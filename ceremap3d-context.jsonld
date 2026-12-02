@@ -54,6 +54,9 @@
         "startLocationName": "cm3d:startLocationName",
         "endLocationName": "cm3d:endLocationName",
         "sourceObjectId": "cm3d:sourceObjectId",
-        "sectioningCode": "cm3d:sectioningCode"
+        "sectioningCode": "cm3d:sectioningCode",
+        "referenceRoad": "cm3d:referenceRoad",
+        "referenceOffset": "cm3d:referenceOffset",
+        "cumulativeDistance": "cm3d:cumulativeDistance"
     }
 }
