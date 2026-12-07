@@ -59,5 +59,9 @@
     'sourcePeriod': 'http://purl.org/dc/terms/temporal',
     'candidateRoad': 'https://semantics.cerema.fr/ontologies/ceremap3d/candidateRoad',
     'reviewStatus': 'https://semantics.cerema.fr/ontologies/ceremap3d/reviewStatus',
-    'hasIdentificationAssertion': 'https://semantics.cerema.fr/ontologies/ceremap3d/hasIdentificationAssertion'
+    'hasIdentificationAssertion': 'https://semantics.cerema.fr/ontologies/ceremap3d/hasIdentificationAssertion',
+    'linearGeometry': 'cm3d:linearGeometry',
+    'startCumulativeDistance': 'cm3d:startCumulativeDistance',
+    'endCumulativeDistance': 'cm3d:endCumulativeDistance',
+    'geometryLength': 'cm3d:geometryLength'
 }
