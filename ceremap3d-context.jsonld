@@ -8,6 +8,20 @@
         "dcterms": "http://purl.org/dc/terms/",
         "prov": "http://www.w3.org/ns/prov#",
         "dqv": "http://www.w3.org/ns/dqv#",
+        "topo": "http://data.ign.fr/def/topo#",
+        
+        "RoadLane": "its-tn:RoadLane",
+        "NamedRoad": "topo:Voie",
+        
+        "TravelCorridor": "its-tn:TravelCorridor",
+        "TravelCorridorLink": "its-tn:TravelCorridorLink",
+        "TravelCorridorSegment": "its-tn:TravelCorridorSegment",
+        "partOfTravelCorridor": "its-tn:partOfTravelCorridor",
+        
+        "Concept": "skos:Concept",
+        "ConceptScheme": "skos:ConceptScheme",
+        "inScheme": "skos:inScheme",
+        
         "cm3d": "https://semantics.cerema.fr/ontologies/ceremap3d/",
         "Road": "its-tn:Road",
         "RoadLink": "its-tn:RoadLink",
