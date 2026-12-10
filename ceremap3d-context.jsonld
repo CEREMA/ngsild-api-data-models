@@ -16,6 +16,15 @@
         "schema": "https://schema.org/",
         "infra": "https://semantics.cerema.fr/ontologies/infrastructure#",
         "cm3d": "https://semantics.cerema.fr/ontologies/ceremap3d/",
+
+        "Concept": "skos:Concept",
+        "ConceptScheme": "skos:ConceptScheme",
+        
+        "inScheme": "skos:inScheme",
+        "broader": "skos:broader",
+        "narrower": "skos:narrower",
+        "exactMatch": "skos:exactMatch",
+        "closeMatch": "skos:closeMatch",
         
         "RoadLane": "its-tn:RoadLane",
         "NamedRoad": "topo:Voie",
@@ -135,15 +144,6 @@
         
         "hasCondition": "its-reg:hasCondition",
         "hasThreshold": "its-reg:hasThreshold",
-
-        "RoadLane": "its-tn:RoadLane",
-        "NamedRoad": "topo:Voie",
-        
-        "TravelCorridor": "its-tn:TravelCorridor",
-        "TravelCorridorLink": "its-tn:TravelCorridorLink",
-        "TravelCorridorSegment": "its-tn:TravelCorridorSegment",
-        
-        "partOfTravelCorridor": "its-tn:partOfTravelCorridor",
 
         "Organization": "org:Organization",
         "ProductModel": "schema:ProductModel",
