@@ -9,6 +9,12 @@
         "prov": "http://www.w3.org/ns/prov#",
         "dqv": "http://www.w3.org/ns/dqv#",
         "topo": "http://data.ign.fr/def/topo#",
+        "asam": "http://ontology.asam.net/ontologies/Domain#",
+        "asam-core": "http://ontology.asam.net/ontologies/Core#",
+        "its-reg": "https://w3id.org/itsdata/regulation/v1/",
+        "org": "http://www.w3.org/ns/org#",
+        "schema": "https://schema.org/",
+        "infra": "https://semantics.cerema.fr/ontologies/infrastructure#",
         
         "RoadLane": "its-tn:RoadLane",
         "NamedRoad": "topo:Voie",
@@ -78,6 +84,71 @@
         "linearGeometry": "cm3d:linearGeometry",
         "startCumulativeDistance": "cm3d:startCumulativeDistance",
         "endCumulativeDistance": "cm3d:endCumulativeDistance",
-        "geometryLength": "cm3d:geometryLength"
+        "geometryLength": "cm3d:geometryLength",
+
+        "TrafficSign": "asam:TrafficSign",
+
+        "WarningSign": "asam:WarningSign",
+        "RegulatorySign": "asam:RegulatorySign",
+        "InformationSign": "asam:InformationSign",
+        
+        "StaticTrafficSign": "asam:StaticTrafficSign",
+        "DynamicTrafficSign": "asam:DynamicTrafficSign",
+
+        "signFunction": "cm3d:signFunction",
+        "signContentMode": "cm3d:signContentMode",
+        "signType": "cm3d:signType",
+        
+        "Warning": "cm3d:WarningSignFunction",
+        "Regulatory": "cm3d:RegulatorySignFunction",
+        "Information": "cm3d:InformationSignFunction",
+        
+        "Static": "cm3d:StaticSignContentMode",
+        "Dynamic": "cm3d:DynamicSignContentMode",
+
+        "SupportStructure": "infra:SupportStructure",
+
+        "supportType": "infra:supportType",
+        "passiveSafety": "infra:passiveSafety",
+        "retroReflectionClass": "infra:retroReflectionClass",
+        
+        "installedOn": "infra:installedOn",
+        "completedBy": "infra:completedBy",
+        "preSignaledBy": "infra:preSignaledBy",
+
+        "TrafficControlDevice": "its-reg:TrafficControlDevice",
+        "InternationalSign": "its-reg:InternationalSign",
+        
+        "TrafficRegulationOrder": "its-reg:TrafficRegulationOrder",
+        "TrafficRegulation": "its-reg:TrafficRegulation",
+        
+        "CodedRegulation": "its-reg:CodedRegulation",
+        "CodedRegulationWithThreshold": "its-reg:CodedRegulationWithThreshold",
+        "TextualRegulation": "its-reg:TextualRegulation",
+        
+        "nationalSignId": "its-reg:nationalSignId",
+        "hasComponentSign": "its-reg:hasComponentSign",
+        
+        "memberTrafficRegulation": "its-reg:memberTrafficRegulation",
+        "associatedTrafficControlDevice": "its-reg:associatedTrafficControlDevice",
+        "authorizingTrafficRegulation": "its-reg:authorizingTrafficRegulation",
+        
+        "hasCondition": "its-reg:hasCondition",
+        "hasThreshold": "its-reg:hasThreshold",
+
+        "RoadLane": "its-tn:RoadLane",
+        "NamedRoad": "topo:Voie",
+        
+        "TravelCorridor": "its-tn:TravelCorridor",
+        "TravelCorridorLink": "its-tn:TravelCorridorLink",
+        "TravelCorridorSegment": "its-tn:TravelCorridorSegment",
+        
+        "partOfTravelCorridor": "its-tn:partOfTravelCorridor",
+
+        "Organization": "org:Organization",
+        "ProductModel": "schema:ProductModel",
+        
+        "manufacturer": "schema:manufacturer",
+        "model": "schema:model"
     }
 }
