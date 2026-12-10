@@ -15,6 +15,7 @@
         "org": "http://www.w3.org/ns/org#",
         "schema": "https://schema.org/",
         "infra": "https://semantics.cerema.fr/ontologies/infrastructure#",
+        "cm3d": "https://semantics.cerema.fr/ontologies/ceremap3d/",
         
         "RoadLane": "its-tn:RoadLane",
         "NamedRoad": "topo:Voie",
@@ -28,7 +29,6 @@
         "ConceptScheme": "skos:ConceptScheme",
         "inScheme": "skos:inScheme",
         
-        "cm3d": "https://semantics.cerema.fr/ontologies/ceremap3d/",
         "Road": "its-tn:Road",
         "RoadLink": "its-tn:RoadLink",
         "RoadSection": "its-tn:RoadSection",
