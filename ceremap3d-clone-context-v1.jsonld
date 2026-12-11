@@ -1,0 +1,13 @@
+{
+  "@context": [
+    "https://cerema.github.io/ngsild-api-data-models/ceremap3d-compound.jsonld",
+    {
+      "cm3dCloneAttr_f60d65626b982cca785d9ba206a681f2f239901719da923690b418eaff130c9f": "ngsi-ld:default-context/referenceOffset",
+      "cm3dCloneAttr_cf264e016c5d7aa06b66dad03defa4e6714d8c29c129a33393fe202d0220396a": "ngsi-ld:default-context/cumulativeDistance",
+      "cm3dCloneAttr_5c50ff9ccc9c271a014f6c649b29899c4d7ed71d1ecdcc8c66d8c26889b112f1": "ngsi-ld:default-context/referenceRoad",
+      "cm3dCloneAttr_af079d5051e2b7334c4e1e9dcc6c5bcec48a8e6e44856a4dd1ae0b769a3507a1": "ngsi-ld:default-context/linearGeometry",
+      "cm3dCloneAttr_3cbd24548bf99136615beb3d73f7418cf943815d1b1e8aed369aea41942e7fbb": "ngsi-ld:default-context/endCumulativeDistance",
+      "cm3dCloneAttr_8adc8dc52e0de62d47169f6df60900c96d4822c53c5d43ffcae518068c970396": "ngsi-ld:default-context/startCumulativeDistance"
+    }
+  ]
+}
