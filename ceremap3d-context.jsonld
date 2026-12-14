@@ -145,6 +145,11 @@
         "hasCondition": "its-reg:hasCondition",
         "hasThreshold": "its-reg:hasThreshold",
 
+        "descriptionIreve": "cm3d:descriptionIreve",
+        "commentaire": "cm3d:commentaire",
+        "actuel": "cm3d:actuel",
+        "parDecision": "cm3d:parDecision",
+
         "Organization": "org:Organization",
         "ProductModel": "schema:ProductModel",
         
