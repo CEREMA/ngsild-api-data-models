@@ -94,6 +94,7 @@
         "startCumulativeDistance": "cm3d:startCumulativeDistance",
         "endCumulativeDistance": "cm3d:endCumulativeDistance",
         "geometryLength": "cm3d:geometryLength",
+        "declaredManager": "cm3d:declaredManager",
 
         "TrafficSign": "asam:TrafficSign",
 
