@@ -96,6 +96,7 @@
         "geometryLength": "cm3d:geometryLength",
         "declaredManager": "cm3d:declaredManager",
         "declaredRoadNetworkCategory": "cm3d:declaredRoadNetworkCategory",
+        "sourceIdentifier": "cm3d:sourceIdentifier",
 
         "TrafficSign": "asam:TrafficSign",
 
